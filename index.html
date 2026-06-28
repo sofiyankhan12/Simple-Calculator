@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="calc" aria-label="Calculator">
+        <div class="calc__header">
+          <div class="calc__title">Calculator</div>
+          <div class="calc__subtitle">HTML • CSS • JavaScript</div>
+        </div>
+
+        <div class="calc__display" aria-live="polite">
+          <div class="calc__expression" id="expression">&nbsp;</div>
+          <div class="calc__value" id="display">0</div>
+        </div>
+
+        <div class="calc__keys" role="group" aria-label="Calculator keys">
+          <button class="key key--secondary" data-action="clear">AC</button>
+          <button class="key key--secondary" data-action="backspace">⌫</button>
+          <button class="key key--secondary" data-op="/">÷</button>
+          <button class="key key--secondary" data-op="*">×</button>
+
+          <button class="key" data-digit="7">7</button>
+          <button class="key" data-digit="8">8</button>
+          <button class="key" data-digit="9">9</button>
+          <button class="key key--secondary" data-op="-">−</button>
+
+          <button class="key" data-digit="4">4</button>
+          <button class="key" data-digit="5">5</button>
+          <button class="key" data-digit="6">6</button>
+          <button class="key key--secondary" data-op="+">+</button>
+
+          <button class="key" data-digit="1">1</button>
+          <button class="key" data-digit="2">2</button>
+          <button class="key" data-digit="3">3</button>
+          <button class="key key--secondary key--equals" data-action="equals">=</button>
+
+          <button class="key key--wide" data-digit="0">0</button>
+          <button class="key" data-action="dot">.</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+
